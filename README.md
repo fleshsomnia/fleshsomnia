@@ -151,9 +151,8 @@ another hwoslove w meeeee<333 <br>
 
 
   moreeee hwoslove x me ahyug <br>
-  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_04-14-33.gif" alt="MORE LOVELY HWOARANG DRAWINGS THE GANGS MAKES ME HAPPY FOR THIS" height="auto" width="auto"> <br>
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_04-14-33.gif" alt="MORE LOVELY HWOARANG DRAWINGS THE GANGS MAKES ME HAPPY FOR THIS" height="auto" width="500"> <br>
 
-  
   cryinhcuz "salad fingers" <br>
   <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-54-48.gif" alt="SALAD FINGERS TKAING A SHIT" height="auto" width="500"> <br>
 
