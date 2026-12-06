@@ -132,3 +132,33 @@ ME N HIMMMUGHHGUH LOVEMYBF/HUSB <br>
 </details>
 
 </div>
+
+<div align="center">
+
+<details>
+  <summary>awesome times w my party furriends</summary>
+
+  me btw
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-36-49.gif" alt="DRAWING A SEAL GETTING PAT PAT N FED SALMON!! SO CUTE AAWWW" height="auto" width="auto"> <br>
+  
+
+ me n bby hwoslove
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-20-48.gif" alt="HWOSIRGIL CANON" height="Auto" width="auto"> <br>
+
+
+another hwoslove w meeeee<333
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-55-55.gif" alt="FUCK YEAHHH" height="" width=""> <br>
+
+
+  moreeee hwoslove x me ahyug
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_04-14-33.gif" alt="MORE LOVELY HWOARANG DRAWINGS THE GANGS MAKES ME HAPPY FOR THIS" height="auto" width="auto"> <br>
+
+  
+  cryinhcuz "salad fingers"
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-54-48.gif" alt="SALAD FINGERS TKAING A SHIT" height="auto" width="auto"> <br>
+
+  more of seallies that brings warmth to me seally hearty
+  <img 
+src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_04-33-22.gif" alt="Me seally!!! mememememe" height="auto" width="auto">
+</details>
+</div>
