@@ -138,27 +138,27 @@ ME N HIMMMUGHHGUH LOVEMYBF/HUSB <br>
 <details>
   <summary>awesome times w my party furriends</summary>
 
-  me btw
-  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-36-49.gif" alt="DRAWING A SEAL GETTING PAT PAT N FED SALMON!! SO CUTE AAWWW" height="auto" width="auto"> <br>
+  me btw <br>
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-36-49.gif" alt="DRAWING A SEAL GETTING PAT PAT N FED SALMON!! SO CUTE AAWWW" height="auto" width="500"> <br>
   
 
- me n bby hwoslove
-  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-20-48.gif" alt="HWOSIRGIL CANON" height="Auto" width="auto"> <br>
+ me n bby hwoslove <br>
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-20-48.gif" alt="HWOSIRGIL CANON" height="Auto" width="500"> <br>
 
 
-another hwoslove w meeeee<333
-  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-55-55.gif" alt="FUCK YEAHHH" height="" width=""> <br>
+another hwoslove w meeeee<333 <br>
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-55-55.gif" alt="FUCK YEAHHH" height="" width="500"> <br>
 
 
-  moreeee hwoslove x me ahyug
+  moreeee hwoslove x me ahyug <br>
   <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_04-14-33.gif" alt="MORE LOVELY HWOARANG DRAWINGS THE GANGS MAKES ME HAPPY FOR THIS" height="auto" width="auto"> <br>
 
   
-  cryinhcuz "salad fingers"
-  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-54-48.gif" alt="SALAD FINGERS TKAING A SHIT" height="auto" width="auto"> <br>
+  cryinhcuz "salad fingers" <br>
+  <img src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_03-54-48.gif" alt="SALAD FINGERS TKAING A SHIT" height="auto" width="500"> <br>
 
-  more of seallies that brings warmth to me seally hearty
+  more of seallies that brings warmth to me seally hearty <br>
   <img 
-src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_04-33-22.gif" alt="Me seally!!! mememememe" height="auto" width="auto">
+src="https://file.garden/ZroW4OcqSGtS0a5j/album_2026-11-09_04-33-22.gif" alt="Me seally!!! mememememe" height="auto" width="500">
 </details>
 </div>
