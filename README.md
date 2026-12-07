@@ -99,11 +99,12 @@ me n mateo
 <details>
   <summary>Ⅰ ⁚ pony town</summary>
 
-  <p>cuddles/kiss/boop/headrubs highly encouraged .　w2i are also ok so we can see what u said to us</p>
-  <p> we will block freely + dni criterias still applies</p>
+  <p>cuddles/kiss/boop/headrubs highly encouraged . w2i are also ok so we can be more direct when chatting</p>
+  <p> we will block freely + we're also aware whats problematic or not</p>
    <p>open for new friends and we love it if consistent w chatting us. we're bored easily w small talks</p>
   <p>treat us with respect, in return we'll treat you the same way</p>
   <p>direct communication >>> social cues/hints . we do not always get what u tryna say or onto idk</p>
+  <p>we dont always approach you first regardless friends or not unless party/close friends</p>
   <p>if venting , do ask , as we lack showing you comfort but we'll try to listen. </p>
 </details>
 </div>
@@ -114,12 +115,12 @@ me n mateo
   <summary>Ⅱ ⁚ precautions</summary>
   
   <p>we're INCREDIBLY silent all the time even if after/during interaction | super close friends are exceptions</p>
-    <p>sometimes being silent means we're actually comfortable.</p>
+    <p>*sometimes* being silent means we're actually comfortable/dont feel like interacting</p>
    <p>any unsolicited romance advances can make us feel uncomfortable unless [close]friends</p>
-  <p>dont pressure us to talk as we process things a little slow or too fast especially when overwhelmed</p>
-  <p>we would probably walk away or leave the game to be with our close friends/doing something else, ofc we tell you first if we wanted to.
+  <p>dont pressure us to talk more as we process things a little slow or too fast especially when overwhelmed</p>
+  <p>we would probably walk away or leave the game to be with our close friends/do smth else, informed or uninformed.
   <p>we have a bit of crowd discomfort especially if theres alot of unfamiliar people</p>
-  <p>we are not always open / talkative or friendly to people who arent in our friendlist</p>
+  <p>we are not always open/talkative or friendly to people who arent in our friendlist</p>
 </details>
 </div>
 
