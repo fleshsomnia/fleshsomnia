@@ -3,10 +3,11 @@
 <details>
   <summary>stamps uaughuhhg</summary>
 <br>
+<table>
+<tr>
+<td align="center">
 <p> i make cool stamps its awesome</p>
 <p> all of them here are selfmade trust</p>
-  <table>
-<tr>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%200.png" alt="doppel" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%201.png" alt="doppel" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%202.png" alt="doppel" width="100>
@@ -15,6 +16,10 @@
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20hwo.png" alt="hwo" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="you dont dare question this one" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20poob.png" alt="poob kinnie" width="100"> <br>
+  </a>
+</td>
+</tr>
+</table>
 <table>
 <tr>
 <td align="center">
@@ -26,16 +31,22 @@
 </td>
 </tr>
 </table>
-</td>
-</tr>
-</table>
-</div>
+
+<table>
+<tr>
 <div align="center">
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
 <img src="https://files.catbox.moe/5l81i6.gif" width="100"> <br>
 me n mateo
+<table>
+<tr>
+</a>
+</td>
+</tr>
+</table>
+
 <table>
 <tr>
 <td align="center">
