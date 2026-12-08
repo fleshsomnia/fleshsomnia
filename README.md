@@ -7,7 +7,7 @@
 <tr>
 <td align="center">
 <p> i make cool stamps its awesome</p>
-<p> all of them here are selfmade trust</p>
+<p>myyyy stuff n some are fictkins, kins , my f/o<3 n interest | all are self-made trust</p>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%200.png" alt="doppel" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%201.png" alt="doppel" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%202.png" alt="doppel" width="100>
@@ -48,6 +48,7 @@ me n mateo
 </tr>
 </table>
 
+<div align="center">
 <table>
 <tr>
 <td align="center">
