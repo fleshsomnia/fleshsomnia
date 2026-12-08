@@ -30,7 +30,6 @@
 </tr>
 </table>
 </div>
-</details>
 <div align="center">
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
