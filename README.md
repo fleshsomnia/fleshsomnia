@@ -22,7 +22,7 @@
 
 <table>
 <tr>
-<td align="center">
+<td align="right">
 <p> music stamps:p </p>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/Killer%20-%20Mareux.gif" alt="killer by mareux" width="100">
 <img src="https://files.catbox.moe/f6yqie.gif" alt="my own summer (shove it) by deftones" width="100">
@@ -33,8 +33,8 @@
 
 <table>
 <tr>
-<td align="right">
-<div align="right">
+<td align="left">
+<div align="left">
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
