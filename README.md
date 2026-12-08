@@ -1,5 +1,4 @@
-
-<div align="center">
+<div align="left">
 
 <details>
   <summary>stamps uaughuhhg</summary>
@@ -34,8 +33,8 @@
 
 <table>
 <tr>
-<td align="center">
-<div align="center">
+<td align="right">
+<div align="right">
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
@@ -69,7 +68,7 @@ me n mateo
 
 </div>
 
-<div align="center">
+<div align="right">
 
 <details>
   <summary>sirgil</summary>
@@ -89,13 +88,22 @@ me n mateo
 </details>
 </div>
 
+<div align="center">
+
+<details>
+  <summary>awesomefies</summary>
+<img width="300" alt="Screenshot (876)" src="https://github.com/user-attachments/assets/92e05195-aee4-4c3d-a469-3e8cf4ac0e06" /> <br>
++ klown too
+</details>
+</div>
+
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zagpfr6pvi7t6x6m2d3nsey5fi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=5f3782&interchange=false&profanity=false&hide_remaster=false&bar_color=b8952c&bar_color_cover=true&mode=dark">
   </a>
 </p>
 
-<div align="center">
+<div align="left">
   
 <details>
   <summary>awesomeies</summary>
@@ -117,7 +125,7 @@ me n mateo
 </table>
 </div>
 
-<div align="center">
+<div align="right">
 
 <details>
   <summary>Ⅰ ⁚ pony town</summary>
@@ -147,7 +155,7 @@ me n mateo
 </details>
 </div>
 
-<div align="center">
+<div align="left">
 
 <details>
   <summary>f/o</summary>
