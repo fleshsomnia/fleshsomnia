@@ -47,6 +47,7 @@ me n mateo
 </td>
 </tr>
 </table>
+</div>
 
 <div align="center">
 
