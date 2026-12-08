@@ -20,7 +20,7 @@
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/Headless%20-%20Deftones.gif" alt="headless" width="100">
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
-<img src="https://files.catbox.moe/7q7irk.gif" alt="stop looking at my coding" width="100"> <br>
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
 <img src="https://files.catbox.moe/5l81i6.gif" width="100"> <br>
 me n mateo
 <table>
