@@ -15,9 +15,22 @@
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20hwo.png" alt="hwo" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20avery.png" alt="you dont dare question this one" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20poob.png" alt="poob kinnie" width="100"> <br>
+<table>
+<tr>
+<td align="center">
+<p> music stamps:p </p>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/Killer%20-%20Mareux.gif" alt="killer by mareux" width="100">
 <img src="https://files.catbox.moe/f6yqie.gif" alt="my own summer (shove it) by deftones" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/Headless%20-%20Deftones.gif" alt="headless" width="100">
+</a>
+</td>
+</tr>
+</table>
+</td>
+</tr>
+</table>
+</div>
+</details>
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
