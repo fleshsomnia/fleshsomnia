@@ -49,23 +49,6 @@ me n mateo
 </table>
 
 <div align="center">
-<table>
-<tr>
-<td align="center">
-<p> in this box means theyre f2u</p>
-<img src="https://files.catbox.moe/lkat8n.gif" width="100">
-<img src="https://files.catbox.moe/5xqe77.gif" width="100">
-</a>
-</td>
-</tr>
-</table>
-</td>
-</tr>
-</table>
-</div>
-</details>
-
-<div align="center">
 
 <details>
   <summary>links</summary>
