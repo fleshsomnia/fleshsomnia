@@ -5,7 +5,7 @@
 <br>
 <table>
 <tr>
-<td align="center">
+<td align="left">
 <p> i make cool stamps its awesome</p>
 <p>myyyy stuff n some are fictkins, kins , my f/o<3 n interest | all are self-made trust</p>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%200.png" alt="doppel" width="100">
@@ -22,7 +22,7 @@
 
 <table>
 <tr>
-<td align="right">
+<td align="center">
 <p> music stamps:p </p>
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/Killer%20-%20Mareux.gif" alt="killer by mareux" width="100">
 <img src="https://files.catbox.moe/f6yqie.gif" alt="my own summer (shove it) by deftones" width="100">
@@ -33,8 +33,8 @@
 
 <table>
 <tr>
-<td align="left">
-<div align="left">
+<td align="right">
+<div align="right">
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
@@ -48,7 +48,7 @@ me n mateo
 <!-- F2U BOX -->
 <table>
 <tr>
-<td align="center">
+<td align="right">
 <p>in this box means theyre f2u</p>
 <img src="https://files.catbox.moe/lkat8n.gif" width="100">
 <img src="https://files.catbox.moe/5xqe77.gif" width="100">
