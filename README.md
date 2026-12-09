@@ -35,6 +35,7 @@
 <tr>
 <td align="right">
 <div align="right">
+<img src="https://files.catbox.moe/g0cl59.gif" width="100">
 <img src="https://files.catbox.moe/3b1icj.gif" width="100">
 <img src="https://files.catbox.moe/9kzrn8.gif" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
