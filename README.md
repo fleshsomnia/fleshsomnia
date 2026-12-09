@@ -76,6 +76,7 @@
     <td colspan="3" align="center">
       <br>
       <div align="center">
+        <sup> all stamps are selfmade trust (except the seals stamps/divider)</sup> <br>
           <img src="https://file.garden/ZroW4OcqSGtS0a5j/Killer%20-%20Mareux.gif" alt="killer by mareux" width="100">
         <img src="https://files.catbox.moe/f6yqie.gif" alt="my own summer (shove it) by deftones" width="100">
 <img src="https://file.garden/ZroW4OcqSGtS0a5j/Headless%20-%20Deftones.gif" alt="headless" width="100">
