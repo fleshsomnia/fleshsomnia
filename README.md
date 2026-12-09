@@ -23,7 +23,7 @@
         <p align="center">sirgil or doppel</p>
           <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%200.png" alt="doppel" width="20%"> <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%201.png" width="20%"> <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%202.png" width="20%"> <img src="https://file.garden/ZroW4OcqSGtS0a5j/stamp%20doppel%203.png" width="20%">
         <p align="center">they/them only + fem/masc terms</p>
-          <p>intj 8w9 854 sx / sp /s o</p>
+          <p>intj 8w9 854 sx / sp / so</p>
         <img src="https://file.garden/ZroW4OcqSGtS0a5j/76775933_KOfeiVv56zf7l2J.png"> <img src="https://file.garden/ZroW4OcqSGtS0a5j/76775489_lEd101yVEdJ2T6T.png"> <img src="https://file.garden/ZroW4OcqSGtS0a5j/76775965_NLh0TJ2PIJnBfl2.png"> <img src="https://file.garden/ZroW4OcqSGtS0a5j/76775530_VXRhwwhFe2hL2Dp.png">
         <p align="center">17 y/o</p>
         <p align="center">hwoarang selfshipper [softsharing]</p>
