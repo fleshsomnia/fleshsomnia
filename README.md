@@ -1,1 +1,1 @@
-too cool to add my stuff here and the links
+go ask abt me yourself bro stop hidinhghhhhn
