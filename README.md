@@ -27,7 +27,7 @@ DOTN ATTCK MME
   <sup>absurd/dark humor "ima kms" jokes warniiiing,,o_0⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
 <sup>im not adding prof links cuz i prefr direct communication</sup><br>
   <sup>ik how to do those coding shits im lazy to do much with it lol >_></sup><br>
-  <sup>the awesomeies i know of are in my following list (some arent there.) THEY'RE ALL SO AWESOME x10 TO ME</sup>
+  <sup>the awesomeies i know of are in my following list (some arent there.) THEY'RE ALL SO AWESOME x10 TO ME</sup> <br>
   <sup>cuddling is so cute lets cuddle WHEN I SEE YOU.</sup>
   </a>
 </td>
