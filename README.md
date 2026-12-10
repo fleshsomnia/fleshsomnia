@@ -83,7 +83,7 @@
           <br>
           <img src="https://supplies.ju.mp/assets/images/tiny1/db6b57af.gif?v=c214c26a"> ⠀⠀ ⠀⠀ ⠀⠀<sup> my lovely wovewy f/o hwoarang </sup> ⠀⠀ ⠀⠀ ⠀⠀<img src="https://i.postimg.cc/8zCPC7fJ/95075922-5581-456-F-9-B79-B1-B2-E1-AC7415.gif">
           <div align="center">
-<img src="https://files.catbox.moe/5l81i6.gif" width="50%">  <br>
+<img src="https://files.catbox.moe/5l81i6.gif" width="20%">  <br>
 <sup>me n mateo</sup>
       </div>
     </td>
