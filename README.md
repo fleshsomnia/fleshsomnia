@@ -20,6 +20,7 @@ i fuckinhh love bareback anal sex!!!... /JJJJJJJJ
   <table>
 <tr>
 <td align="center">
+  <sup> neurodivergent. obviously </sup>
   <sup>sirgil or doppel or sejopi⠀⠀psychologically a harp seal (its beyond just being a fan of them)</sup><br>
   <sup>17 yo who loevs hwoarang cuz hes my f/o⠀⠀they/them prns only⠀⠀⠀⠀boygirl/bigender , im heavily on the ace-spec <br></sup>
   <sup>absurd/dark humor "ima kms" jokes warniiiing,,o_0⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
