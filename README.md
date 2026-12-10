@@ -77,22 +77,14 @@
       <br>
       <div align="center">
         <sup> all stamps are selfmade trust (except the seals stamps/divider)</sup> <br>
-          <img src="https://file.garden/ZroW4OcqSGtS0a5j/Killer%20-%20Mareux.gif" alt="killer by mareux" width="100">
-        <img src="https://files.catbox.moe/f6yqie.gif" alt="my own summer (shove it) by deftones" width="100">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/Headless%20-%20Deftones.gif" alt="headless" width="100">
-        <br>
       <div align="center">
         <img src="https://files.catbox.moe/473g5u.png" width="50%" alt="HWOBABY">
         <p align="center">
           <br>
           <img src="https://supplies.ju.mp/assets/images/tiny1/db6b57af.gif?v=c214c26a"> ⠀⠀ ⠀⠀ ⠀⠀<sup> my lovely wovewy f/o hwoarang </sup> ⠀⠀ ⠀⠀ ⠀⠀<img src="https://i.postimg.cc/8zCPC7fJ/95075922-5581-456-F-9-B79-B1-B2-E1-AC7415.gif">
           <div align="center">
-            <img src="https://files.catbox.moe/g0cl59.gif" width="100">
-<img src="https://files.catbox.moe/3b1icj.gif" width="100">
-<img src="https://files.catbox.moe/9kzrn8.gif" width="100">
-<img src="https://file.garden/ZroW4OcqSGtS0a5j/BRYAN%20FURY%20%5Bstamp%5D.gif" alt="stop looking at my coding" width="100"> <br>
-<img src="https://files.catbox.moe/5l81i6.gif" width="100">  <br>
-me n mateo
+<img src="https://files.catbox.moe/5l81i6.gif" width="50%">  <br>
+<sup>me n mateo</sup>
       </div>
     </td>
   </tr>
