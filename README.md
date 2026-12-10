@@ -76,8 +76,6 @@
     <td colspan="3" align="center">
       <br>
       <div align="center">
-        <sup> all stamps are selfmade trust (except the seals stamps/divider)</sup> <br>
-      <div align="center">
         <img src="https://files.catbox.moe/473g5u.png" width="80%" alt="HWOBABY">
         <p align="center">
           <br>
