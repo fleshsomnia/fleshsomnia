@@ -78,10 +78,10 @@
       <div align="center">
         <sup> all stamps are selfmade trust (except the seals stamps/divider)</sup> <br>
       <div align="center">
-        <img src="https://files.catbox.moe/473g5u.png" width="50%" alt="HWOBABY">
+        <img src="https://files.catbox.moe/473g5u.png" width="80%" alt="HWOBABY">
         <p align="center">
           <br>
-          <img src="https://supplies.ju.mp/assets/images/tiny1/db6b57af.gif?v=c214c26a"> ⠀⠀ ⠀⠀ ⠀⠀<sup> my lovely wovewy f/o hwoarang </sup> ⠀⠀ ⠀⠀ ⠀⠀<img src="https://i.postimg.cc/8zCPC7fJ/95075922-5581-456-F-9-B79-B1-B2-E1-AC7415.gif">
+          <img src="https://supplies.ju.mp/assets/images/tiny1/db6b57af.gif?v=c214c26a"> ⠀⠀ ⠀⠀<sup> my lovely wovewy f/o hwoarang </sup> ⠀⠀ ⠀⠀<img src="https://i.postimg.cc/8zCPC7fJ/95075922-5581-456-F-9-B79-B1-B2-E1-AC7415.gif">
           <div align="center">
 <img src="https://files.catbox.moe/5l81i6.gif" width="20%">  <br>
 <sup>me n mateo</sup>
@@ -133,7 +133,7 @@
           ⅵ . <br> pony town
         </summary>
             <img src="https://64.media.tumblr.com/d850c73d9bfe9d0fda8dfdcfb744c898/b505c789e8456d93-da/s250x400/07bf5a8851ecc5560eaba922bc3ac436b8b55646.gifv" width="40%">
-        <p>affections + booping + compliments/crowning are absolutely fine</p>
+        <p>int freely/w2i , affections + booping + compliments/crowning are absolutely ok</p>
 <sup>ⅰ . doesnt matter friends or not</sup>
             <p> ———————————————— </p>
   <p> we will block freely + we're also aware whats problematic or not</p>
