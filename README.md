@@ -14,9 +14,12 @@
 <br>
 <br>
 <div align="Center">
-  17 yo who loevs hwoarang cuz hes my f/o⠀⠀they/them prns only⠀⠀⠀⠀boygirl/bigender , im heavily on ace-spec <br>
-  absurd/dark humor "ima kms" jokes warniiiing,,. o_0⠀⠀im not adding prof links cuz i prefr direct communication, shoot me a whisper;) <br>
-  ik how to do those coding shits im lazy to do much with it lol
+  <sup>sirgil or doppel or sejopi⠀⠀psychologically a harp seal (its beyond just being a fan of them)</sup><br>
+  <sup>17 yo who loevs hwoarang cuz hes my f/o⠀⠀they/them prns only⠀⠀⠀⠀boygirl/bigender , im heavily on the ace-spec <br></sup>
+  <sup>absurd/dark humor "ima kms" jokes warniiiing,,o_0⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
+<sup>im not adding prof links cuz i prefr direct communication</sup><br>
+  <sup>ik how to do those coding shits im lazy to do much with it lol >_></sup><br>
+  <sup>the awesomeies i know of are in my following list (some arent there.)</sup>
 </div>
 <br>
 <br>
