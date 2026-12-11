@@ -25,7 +25,7 @@ DOTN ATTCK MME
   <sup>sirgil or doppel or sejopi⠀⠀psychologically a harp seal (its beyond just being a fan of them)</sup><br>
   <sup>17 yo who loevs hwoarang cuz hes our f/o⠀⠀they/them prns only⠀⠀⠀⠀boygirl/bigender , we're heavily on the ace-spec <br></sup>
   <sup>absurd/dark humor "ima kms" jokes warniiiing,,o_0⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
-<sup>im not adding prof links cuz we prefr direct communication (our response can vary)</sup><br>
+<sup>we're not adding prof links cuz we prefr direct communication (our response can vary)</sup><br>
   <sup>ik how to do those coding shits we're lazy to do so much with it lol</sup><br>
   <sup>the awesomeies we know of are in my following list (some arent there.) THEY'RE ALL SO AWESOMEx10 TO uS</sup> <br>
   <sup>cuddling is so cute lets cuddle WHEN WE SEE YOU.</sup><br>
