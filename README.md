@@ -29,7 +29,6 @@ DOTN ATTCK MME
   <sup>ik how to do those coding shits im lazy to do so much with it lol</sup><br>
   <sup>the awesomeies i know of are in my following list (some arent there.) THEY'RE ALL SO AWESOMEx10 TO ME</sup> <br>
   <sup>cuddling is so cute lets cuddle WHEN I SEE YOU.</sup><br>
-  <sup>not always offtab or afk tf am i farming playtime hrs for...</sup>
   </a>
 </td>
 </tr>
