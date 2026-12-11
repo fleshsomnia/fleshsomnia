@@ -10,6 +10,7 @@ DOTN ATTCK MME
 <br>
 <br>
 <br>
+![](https://komarev.com/ghpvc/?username=sejopi&style=plastic&color=&BA3311)
 <br>
 <br>
 <br>
