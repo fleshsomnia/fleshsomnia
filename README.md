@@ -10,7 +10,12 @@ DOTN ATTCK MME
 <br>
 <br>
 <br>
-![](https://komarev.com/ghpvc/?username=sejopi&style=plastic&color=&BA3311)
+
+<div align="center">
+  
+![](https://komarev.com/ghpvc/?username=sejopi&style=plastic&color=BA3311&label=pepsi+cans+up+my+ass)
+  
+</div>
 <br>
 <br>
 <br>
