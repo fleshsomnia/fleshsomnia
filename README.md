@@ -27,7 +27,7 @@ DOTN ATTCK MME
   <table>
 <tr>
 <td align="center">
-<img src="https://files.catbox.moe/ewr3s7.gif" width="20%"><br>
+<img src="https://file.garden/ZroW4OcqSGtS0a5j/me%20btw%20eliza%20%5Bstamp%5D.gif" width="20%"><br>
   <sup> neurodivergent obviously</sup><br>
   <sup>sirgil · sejopi⠀⠀PSYCHOLOGICALLY a harp seal</sup><br>
   <sup>17 yo who loevs hwoarang cuz hes MY f/o⠀⠀they/them prns only<br></sup>
