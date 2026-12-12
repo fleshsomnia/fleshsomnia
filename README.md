@@ -27,7 +27,7 @@ DOTN ATTCK MME
   <table>
 <tr>
 <td align="center">
-<img src="https://files.catbox.moe/ewr3s7.gif" width="20%"><img src="https://files.catbox.moe/ar5vv0.gif" width="20%"><br>
+<img src="https://files.catbox.moe/ewr3s7.gif" width="20%"><br>
   <sup> neurodivergent obviously</sup><br>
   <sup>sirgil · sejopi⠀⠀PSYCHOLOGICALLY a harp seal</sup><br>
   <sup>17 yo who loevs hwoarang cuz hes MY f/o⠀⠀they/them prns only<br></sup>
@@ -37,6 +37,7 @@ DOTN ATTCK MME
 <sup>no profile links cuz direct communication IS super enc (our response can vary)</sup><br>
   <sup>ik how to do those coding shits just lazy to do tons w efforts</sup><br>
   <sup>the awesomeies IK OF R IN my follwing list (somearentthere) THERYE ALL SO AWESOMEx10 to me</sup> <br>
+  <img src="https://files.catbox.moe/ar5vv0.gif" width="20%">
   </a>
 </td>
 </tr>
