@@ -27,16 +27,16 @@ DOTN ATTCK MME
   <table>
 <tr>
 <td align="center">
+<img src="https://files.catbox.moe/ewr3s7.gif" width="40%"><img src="https://files.catbox.moe/ar5vv0.gif" width="40%"><br>
   <sup> neurodivergent obviously</sup><br>
-  <sup>sirgil · doppel · sejopi⠀⠀psychologically a harp seal (its beyond just being a fan of them)</sup><br>
+  <sup>sirgil · sejopi⠀⠀PSYCHOLOGICALLY a harp seal</sup><br>
   <sup>17 yo who loevs hwoarang cuz hes MY f/o⠀⠀they/them prns only<br></sup>
   <sup>boygirl/bigender + heavily on the acespec <br></sup>
-  <sup>absurd/dark humor "ima kms" jokes warniiiing,,o_0⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
-  <sup>can appear as blunt and expressive ≠ rude/hostile #KNOWDAT</sup><br>
-<sup>no profile links cuz we prefr direct communication (our response can vary)</sup><br>
-  <sup>ik how to do those coding shits we're lazy to do so much with it lol</sup><br>
-  <sup>the awesomeies we know of are in my following list (some arent there.) THEY'RE ALL SO AWESOMEx10 to me</sup> <br>
-  <sup>cuddling is so cute lets cuddle WHEN I SEE YOUI SEE YOU ISEE YUO I SEEYOOUU.</sup><br>
+  <sup>absurd/dark humor occasionally "ima kms" jokes incoming⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
+  <sup>can appear as blunt and expressive ≠ rude/hostile</sup><br>
+<sup>no profile links cuz direct communication IS super enc (our response can vary)</sup><br>
+  <sup>ik how to do those coding shits just lazy to do tons w efforts</sup><br>
+  <sup>the awesomeies IK OF R IN my follwing list (somearentthere) THERYE ALL SO AWESOMEx10 to me</sup> <br>
   </a>
 </td>
 </tr>
