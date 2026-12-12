@@ -32,7 +32,7 @@ DOTN ATTCK MME
   <sup>17 yo who loevs hwoarang cuz hes MY f/o⠀⠀they/them prns only<br></sup>
   <sup>boygirl/bigender + heavily on the acespec <br></sup>
   <sup>absurd/dark humor "ima kms" jokes warniiiing,,o_0⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
-  <sup>can appear as shameless and expressive heh</sup><br>
+  <sup>can appear as blunt and expressive ≠ rude #KNOWDAT</sup><br>
 <sup>no profile links cuz we prefr direct communication (our response can vary)</sup><br>
   <sup>ik how to do those coding shits we're lazy to do so much with it lol</sup><br>
   <sup>the awesomeies we know of are in my following list (some arent there.) THEY'RE ALL SO AWESOMEx10 to me</sup> <br>
