@@ -29,7 +29,7 @@ DOTN ATTCK MME
 <td align="center">
   <sup> neurodivergent. obviously</sup><br>
   <sup>sirgil or doppel or sejopi⠀⠀psychologically a harp seal (its beyond just being a fan of them)</sup><br>
-  <sup>17 yo who loevs hwoarang cuz hes our f/o⠀⠀they/them prns only⠀⠀⠀⠀boygirl/bigender , we're heavily on the ace-spec <br></sup>
+  <sup>17 yo who loevs hwoarang cuz hes our f/o⠀⠀they/them prns only⠀⠀⠀⠀boygirl/bigender , heavily on the acespec <br></sup>
   <sup>absurd/dark humor "ima kms" jokes warniiiing,,o_0⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
   <sup>can appear as shameless and expressive heh</sup><br>
 <sup>no profile links cuz we prefr direct communication (our response can vary)</sup><br>
