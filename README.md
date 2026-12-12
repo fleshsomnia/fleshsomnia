@@ -36,7 +36,7 @@ DOTN ATTCK MME
 <sup>no profile links cuz we prefr direct communication (our response can vary)</sup><br>
   <sup>ik how to do those coding shits we're lazy to do so much with it lol</sup><br>
   <sup>the awesomeies we know of are in my following list (some arent there.) THEY'RE ALL SO AWESOMEx10 to me</sup> <br>
-  <sup>cuddling is so cute lets cuddle WHEN WE SEE YOU.</sup><br>
+  <sup>cuddling is so cute lets cuddle WHEN I SEE YOUI SEE YOU ISEE YUO I SEEYOOUU.</sup><br>
   </a>
 </td>
 </tr>
