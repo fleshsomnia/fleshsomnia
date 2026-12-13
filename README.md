@@ -34,7 +34,7 @@ DOTN ATTCK MME
   <sup>boygirl/bigender + heavily on the acespec <br></sup>
   <sup>absurd/dark humor occasionally "ima kms" jokes incoming⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
   <sup>can appear as blunt and expressive ≠ rude/hostile</sup><br>
-<sup>no profile links cuz direct communication IS super enc (our response can vary)</sup><br>
+<sup>no profile links cuz direct communication is so encouraged</sup><br>
   <sup>ik how to do those coding shits just lazy to do tons w efforts</sup><br>
   <sup>the awesomeies IK OF R IN my follwing list (somearentthere) THERYE ALL SO AWESOMEx10 to me</sup> <br>
   </a>
