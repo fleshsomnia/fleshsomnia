@@ -36,7 +36,7 @@ DOTN ATTCK MME
   <sup>can appear as blunt and expressive ≠ rude/hostile</sup><br>
 <sup>no profile links cuz direct communication is so encouraged</sup><br>
   <sup>ik how to do those coding shits just lazy to do tons w efforts</sup><br>
-  <sup>the awesomeies IK OF R IN my follwing list (somearentthere) THERYE ALL SO AWESOMEx10 to me</sup>
+  <sup>the awesomeies IK OF R IN my follwing list (somearentthere) THERYE ALL SO AWESOMEx10 to me</sup><br>
   <br>
   </a>
 </td>
