@@ -51,6 +51,9 @@ DOTN ATTCK MME
 <br>
 <br>
 <br>
+  <div align="center" 
+    <img src="https://media1.tenor.com/m/lGKJVkod7VUAAAAd/homestuck-lil-hal.gif" width="100">
+  </div>
 <br>
 <br>
 <br>
