@@ -28,9 +28,9 @@ DOTN ATTCK MME
 <tr>
 <td align="center">
   <br>
-  <sup>copper wishling fictkin</sup>⠀⠀
-  <sup>neurodivergent obviously</sup><br>
-  <sup>sirgil · sejopi⠀⠀⠀⠀⠀PSYCHOLOGICALLY a harp seal irl its beyond being a fan of them</sup><br>
+  <sup>call me Sirgil ·  Sejopi</sup><br>
+  <sup>copper wishling fictkin</sup>⠀⠀<sup>neurodivergent obviously</sup><br>
+  <sup>PSYCHOLOGICALLY a harp seal irl its beyond being a fan of them</sup><br>
   <sup>17 yo who loevs hwoarang cuz hes MY f/o⠀⠀they/them prns only<br></sup>
   <sup>boygirl/bigender + heavily on the acespec <br></sup>
   <sup>absurd/dark humor occasionally "ima kms" jokes incoming⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
