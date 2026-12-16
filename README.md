@@ -28,7 +28,8 @@ DOTN ATTCK MME
 <tr>
 <td align="center">
   <br>
-  <sup> neurodivergent obviously</sup><br>
+  <sup>copper wishling fictkin</sup>⠀⠀
+  <sup>neurodivergent obviously</sup><br>
   <sup>sirgil · sejopi⠀⠀PSYCHOLOGICALLY a harp seal</sup><br>
   <sup>17 yo who loevs hwoarang cuz hes MY f/o⠀⠀they/them prns only<br></sup>
   <sup>boygirl/bigender + heavily on the acespec <br></sup>
