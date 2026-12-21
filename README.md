@@ -36,7 +36,7 @@ DOTN ATTCK MME
 <td align="center">
   <br>
   <sup>call me Sirgil ·  Sejopi</sup><br>
-  <sup>copper wishling fictkin</sup>⠀⠀<sup>neurodivergent obviously</sup><br>
+  <sup>blot the mime + copper wishling fictkins</sup>⠀⠀<sup>neurodivergent obviously</sup><br>
   <sup>PSYCHOLOGICALLY a harp seal irl its beyond being a fan of them</sup><br>
   <sup>17 y/o⠀⠀hwoarang selfshipper⠀⠀they/them prns only<br></sup>
   <sup>boygirl/bigender + heavily on the acespec <br></sup>
