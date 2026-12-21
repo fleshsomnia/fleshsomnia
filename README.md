@@ -40,11 +40,11 @@ DOTN ATTCK MME
   <sup>PSYCHOLOGICALLY a harp seal irl its beyond being a fan of them</sup><br>
   <sup>17 y/o⠀⠀hwoarang selfshipper⠀⠀they/them prns only<br></sup>
   <sup>boygirl/bigender + heavily on the acespec <br></sup>
-  <sup>absurd/dark humor occasionally "ima kms" jokes incoming⠀⠀⠀⠀intj⠀⠀8w9⠀⠀854⠀⠀sx/sp</sup><br>
+  <sup>absurd/dark humor occasionally "ima kms" jokes incoming⠀⠀⠀⠀intj 8w9 854 sx/sp</sup><br>
   <sup>can appear as blunt and expressive ≠ rude/hostile</sup><br>
-<sup>no profile links im tired of indirect interactions...</sup><br>
+<sup>no profile links im bored of indirect interactions.</sup><br>
   <sup>ik how to do those coding shits just lazy to do tons w efforts</sup><br>
-  <sup>the awesomeies IK OF R IN my follwing list (somearentthere) THERYE ALL SO AWESOMEx10 to me</sup><br>
+  <sup>in my following list theyre the awesomeies to me</sup><br>
   <br>
   </a>
 </td>
