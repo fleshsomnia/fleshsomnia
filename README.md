@@ -20,13 +20,6 @@ DOTN ATTCK MME
 <br>
 <br>
 <br>
-
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zagpfr6pvi7t6x6m2d3nsey5fi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=5f3782&interchange=false&profanity=false&hide_remaster=false&bar_color=b8952c&bar_color_cover=true&mode=dark">
-  </a>
-</p>
-
 <br>
 <br>
 <br>
@@ -59,9 +52,11 @@ DOTN ATTCK MME
 <br>
 <br>
 <br>
-  <div align="center">
-    <img src="https://media1.tenor.com/m/lGKJVkod7VUAAAAd/homestuck-lil-hal.gif" width="100">
-  </div>
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=31zagpfr6pvi7t6x6m2d3nsey5fi&cover_image=true&theme=spotify-embed&show_offline=false&background_color=5f3782&interchange=false&profanity=false&hide_remaster=false&bar_color=b8952c&bar_color_cover=true&mode=dark">
+  </a>
+</p>
 <br>
 <br>
 <br>
