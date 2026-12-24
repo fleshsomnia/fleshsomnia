@@ -37,7 +37,8 @@ DOTN ATTCK MME
   <sup>can appear as blunt and expressive ≠ rude/hostile</sup><br>
 <sup>no profile links im bored of indirect interactions.</sup><br>
   <sup>ik how to do those coding shits just lazy to do tons w efforts</sup><br>
-  <sup>in my following list theyre the awesomeies to me</sup><br>
+  <sup>in my following list, theyre all the awesomeies to me WOOHOO</sup><br>
+  <sup>main interests r Tekken (all series) + project zomboid + toons universe n more...</sup>
   <br>
   </a>
 </td>
