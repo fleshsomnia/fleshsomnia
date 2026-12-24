@@ -6,6 +6,10 @@ DOTN ATTCK MME
 <br>
 <br>
 <br>
+<div align="center">
+<img src="https://files.catbox.moe/0mjmlr.png" width="50%"><br>
+  <sub>we've read all of yalls msg one by one properly. ty and we wish u happy holidays. </sub>
+</div>
 <br>
 <br>
 <br>
